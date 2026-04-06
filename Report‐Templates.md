@@ -1,6 +1,6 @@
 # Report Templates
 
-Example report templates can be found under [examples/](https://bitbucket.org/cbless/scandb/src/master/examples/) in this repository.
+Example report templates can be found under [examples/](https://github.com/c-bless/scandb/tree/master/examples) in this repository.
 
 
 ## Database objects injected into a DOCX-template
